@@ -1,0 +1,50 @@
+<svg width="680" viewBox="0 0 680 520" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title>Bazar network architecture</title>
+<desc>Stores (each with five segmented VLANs) connect through regional distribution-centre hubs over an encrypted VPN into the core data centre. The data centre is layered from the internet inward: a DMZ holds the public website and app, an app zone holds ERP, and the deepest data zone holds the databases and Active Directory plus a separately sealed card-data environment (CDE).</desc>
+<style>
+.box{stroke-width:1}
+.t{font-size:14px;font-weight:bold}
+.s{font-size:12px}
+.lbl{font-size:12px}
+.arr{stroke:#555;stroke-width:1.5;fill:none}
+</style>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="none" stroke="#555" stroke-width="1.5"/></marker>
+</defs>
+
+<rect x="270" y="36" width="140" height="44" rx="8" class="box" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="340" y="63" text-anchor="middle" class="t" fill="#2C2C2C">Internet</text>
+<line x1="340" y1="80" x2="340" y2="150" class="arr" marker-end="url(#arrow)"/>
+
+<rect x="230" y="110" width="410" height="370" rx="20" class="box" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="250" y="132" class="t" fill="#0C447C">Core data centre</text>
+
+<rect x="260" y="150" width="350" height="52" rx="8" class="box" fill="#E1F5EE" stroke="#0F6E56"/>
+<text x="435" y="170" text-anchor="middle" class="t" fill="#085041">DMZ</text>
+<text x="435" y="189" text-anchor="middle" class="s" fill="#0F6E56">Public website + app</text>
+<line x1="435" y1="202" x2="435" y2="236" class="arr" marker-end="url(#arrow)"/>
+
+<rect x="260" y="236" width="350" height="52" rx="8" class="box" fill="#FAEEDA" stroke="#854F0B"/>
+<text x="435" y="256" text-anchor="middle" class="t" fill="#633806">App zone</text>
+<text x="435" y="275" text-anchor="middle" class="s" fill="#854F0B">ERP: inventory, finance</text>
+<line x1="435" y1="288" x2="435" y2="320" class="arr" marker-end="url(#arrow)"/>
+
+<rect x="260" y="320" width="350" height="140" rx="12" class="box" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="278" y="342" class="t" fill="#3C3489">Data zone (deepest)</text>
+<rect x="278" y="356" width="150" height="86" rx="8" class="box" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="353" y="388" text-anchor="middle" class="t" fill="#2C2C2C">Databases + AD</text>
+<text x="353" y="408" text-anchor="middle" class="s" fill="#444444">Data + logins</text>
+<rect x="442" y="356" width="150" height="86" rx="8" class="box" fill="#FCEBEB" stroke="#A32D2D"/>
+<text x="517" y="388" text-anchor="middle" class="t" fill="#791F1F">CDE</text>
+<text x="517" y="408" text-anchor="middle" class="s" fill="#A32D2D">Card data, sealed</text>
+
+<rect x="40" y="200" width="160" height="56" rx="8" class="box" fill="#EAF3DE" stroke="#3B6D11"/>
+<text x="120" y="222" text-anchor="middle" class="t" fill="#27500A">Stores x120</text>
+<text x="120" y="241" text-anchor="middle" class="s" fill="#3B6D11">5 VLANs, CDE isolated</text>
+<line x1="120" y1="256" x2="120" y2="300" class="arr" marker-end="url(#arrow)"/>
+<rect x="40" y="300" width="160" height="56" rx="8" class="box" fill="#EAF3DE" stroke="#3B6D11"/>
+<text x="120" y="322" text-anchor="middle" class="t" fill="#27500A">Regional hubs x3</text>
+<text x="120" y="341" text-anchor="middle" class="s" fill="#3B6D11">Aggregate stores</text>
+<text x="206" y="325" text-anchor="start" class="lbl" fill="#555">VPN</text>
+<line x1="200" y1="332" x2="230" y2="332" class="arr" marker-end="url(#arrow)"/>
+</svg>
