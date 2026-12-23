@@ -39,8 +39,8 @@ bazar-secure-network/
 
 ## Architecture at a glance
 
-See [`docs/architecture.md`](docs/architecture.md) for the full design and
-[`docs/diagram.svg`](docs/diagram.svg) for the diagram.
+See [`docs/architecture.md`](architecture.md) for the full design and
+[`docs/diagram.svg`](diagram.svg) for the diagram.
 
 The design layers protection from the outside in: stores are internally segmented,
 connect to the core over encrypted links, and the data centre is zoned so that the
