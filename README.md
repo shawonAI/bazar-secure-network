@@ -31,16 +31,17 @@ and hardening it. The approach is **build it → break it → harden it**.
 
 ```
 bazar-secure-network/
-├── README.md              # this file
+├── README.md                   # this file
 └── docs/
-    ├── architecture.md    # full design: tiers, zones, connectivity, controls
-    └── diagram.svg        # architecture diagram
+    ├── architecture.md         # full design: tiers, zones, connectivity, controls
+    ├── diagram.svg             # architecture diagram
+    └── lab-pentest-report.md   # attack → harden → forensics write-up
 ```
 
 ## Architecture at a glance
 
-See [`docs/architecture.md`](architecture.md) for the full design and
-[`docs/diagram.svg`](diagram.svg) for the diagram.
+See [`docs/architecture.md`](docs/architecture.md) for the full design and
+[`docs/diagram.svg`](docs/diagram.svg) for the diagram.
 
 The design layers protection from the outside in: stores are internally segmented,
 connect to the core over encrypted links, and the data centre is zoned so that the
@@ -58,8 +59,12 @@ CDE, SIEM monitoring, and a tested incident-response + ICO-notification process.
 - [x] Requirements & scope
 - [x] Logical architecture (stores, connectivity, data centre, cloud, DR, suppliers)
 - [x] Security architecture (defence in depth)
-- [ ] Proof of concept — attack a representative slice in an isolated lab (Kali + target)
-- [ ] Hardening & evaluation write-up
+- [x] Proof of concept — attacked a representative slice in an isolated lab (Kali + Metasploitable 2)
+- [x] Hardening recommendations (attack step → control)
+- [x] Forensics — reconstructed the attack from logs
+
+See [`docs/lab-pentest-report.md`](docs/lab-pentest-report.md) for the full
+attack → harden → investigate write-up.
 
 ## Author
 
